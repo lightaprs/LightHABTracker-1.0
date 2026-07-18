@@ -101,7 +101,7 @@ AFSKConfig afskConfig = {
   false,            // alternateSymbolTable - false = '/' , true = '\'
   "LightHABTracker by TA2MUN & TA2WX - AFSK", // statusMessage
   "",               // comment
-  144800000,        // frequency - AFSK TX frequency 144800000 for Europe
+  144390000,        // frequency - AFSK TX frequency 144800000 for Europe
   -1200,            // freqCorrection - Hz. vctcxo frequency correction for si4463
   65000,            // flightInterval - Schedule AFSK beacon every this many miliseconds during flight Default 1 minute
   300000,           // groundInterval - Schedule AFSK beacon every this many miliseconds on the ground Default 5 minute
