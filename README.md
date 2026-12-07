@@ -13,7 +13,7 @@ LightHABTracker comes in **two hardware variants** that differ only in the LoRa 
 | Variant | LoRa module | LoRa frequency range | Flight sketch | Order |
 | --- | --- | --- | --- | --- |
 | **LightHABTracker 1.0** (433 MHz) | [EBYTE E22-400M22S](https://www.cdebyte.com/products/E22-400M22S) (SX1268) | 410–493 MHz | [`hab-tracking-lora-afsk-aprs`](hab-tracking-lora-afsk-aprs) | https://shop.qrp-labs.com/aprs/LightHABTracker |
-| **LightHABTracker 1.0 (868/915/923 MHz)** | [EBYTE E22-900M22S](https://www.cdebyte.com/products/E22-900M22S) (SX1262) | 850–930 MHz | [`hab-tracking-lora-afsk-aprs_868_915_923`](hab-tracking-lora-afsk-aprs_868_915_923) | https://shop.qrp-labs.com/aprs?product_id=236 |
+| **LightHABTracker 1.0 (868/915/923 MHz)** | [EBYTE E22-900M22S](https://www.cdebyte.com/products/E22-900M22S) (SX1262) | 850–930 MHz | [`hab-tracking-lora-afsk-aprs_868_915_923`](hab-tracking-lora-afsk-aprs_868_915_923) | https://shop.qrp-labs.com/lora/LightHABTracker900 |
 
 Choose the 433 MHz variant if you want to be heard by the existing worldwide **LoRa APRS iGate network on 433.775 MHz**. Choose the 868/915/923 MHz variant if 433 MHz is not available to you, or if you run your own LoRa receiver / iGate in the 868, 915 or 923 MHz band.
 
